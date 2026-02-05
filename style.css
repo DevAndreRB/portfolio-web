@@ -1,0 +1,123 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: sans-serif;
+  
+}
+
+.container {
+  display: flex; /* Coloca sidebar e conteúdo lado a lado */
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  width: 240px;
+  background: linear-gradient(to right, #00356b, #4ca1af);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 40px 10px 30px 10px;
+  height: 100%;
+  border-right: 1px solid #4ca1af;
+}
+.sidebar-header{
+  width: 100%;
+  margin-bottom: 16px;
+
+}
+.image{
+  width: 150px;
+  height: 150px;
+  border-radius: 5px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.image:hover{
+  transform: scale(1.2);
+}
+
+.sidebar button {
+  height: 60px;
+  color: #fff;
+  background: transparent;
+  border: 0;
+  font-family:inherit;
+  cursor:pointer;
+  text-align:left;
+  padding: 0;
+}
+.sidebar button > span{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  padding: 0 16px 0 12px;
+  border-radius: 24px;
+  line-height: 1;
+  transition: all 0.2s;
+}
+.sidebar button:hover > span{
+  background: linear-gradient(to right, #030dbf, #04a55f);
+}
+.sidebar button i{
+  position: relative;
+  font-size: 28px;
+  transition: 0.2s;
+}
+.titulo{
+  width: 100%;
+  margin-bottom: 60px;
+}
+.form{
+  padding: 15px;
+}
+
+.content {
+  margin-left: 250px;
+  margin-right: 6px;
+  overflow: hidden;
+  padding: 40px;
+}
+
+/* Esconde todas as abas por padrão */
+.tab-content {
+  display: none;
+}
+
+/* Mostra apenas a aba que tiver a classe .active */
+.tab-content.active {
+  display: block;
+}
+footer{
+  background-color: #f5f5f5;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+  font-size: x-small;
+  font-family: inherit;
+}
+.container-redes{
+  display: flex !important; /* Força o modo flexbox */
+  flex-direction: row;      /* Garante que fiquem lado a lado */
+  gap: 20px;                /* Espaço entre eles */
+  align-items: center;
+  position: fixed;          /* Prende o grupo no canto da tela */
+  bottom: 20px;             /* Empurra para baixo */
+  left: 20px;               /* Empurra para a esquerda */
+  
+  width: auto;              /* Impede que a div ocupe a largura toda */
+  z-index: 1000;
+}
+.icon, .icon2 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
